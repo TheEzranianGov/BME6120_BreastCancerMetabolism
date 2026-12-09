@@ -1,0 +1,101 @@
+assay,unit,pair,rho
+scRNA-seq (cells),CID3921,Hypoxia vs EMT,0.37133174948300995
+scRNA-seq (cells),CID3921,OXPHOS vs EMT,-0.20264203583531315
+scRNA-seq (cells),CID3921,Hypoxia vs Proliferation,-0.18135729816402088
+scRNA-seq (cells),CID3921,OXPHOS vs Proliferation,0.16839980747543773
+scRNA-seq (cells),CID3941,Hypoxia vs EMT,0.21556152332076917
+scRNA-seq (cells),CID3941,OXPHOS vs EMT,-0.27572934679533667
+scRNA-seq (cells),CID3941,Hypoxia vs Proliferation,0.03432332714421185
+scRNA-seq (cells),CID3941,OXPHOS vs Proliferation,0.018094016208591992
+scRNA-seq (cells),CID3948,Hypoxia vs EMT,0.15179500678316157
+scRNA-seq (cells),CID3948,OXPHOS vs EMT,-0.13669251692415682
+scRNA-seq (cells),CID3948,Hypoxia vs Proliferation,-0.04955217634870176
+scRNA-seq (cells),CID3948,OXPHOS vs Proliferation,-0.015197656603289667
+scRNA-seq (cells),CID3963,Hypoxia vs EMT,0.3141080938495869
+scRNA-seq (cells),CID3963,OXPHOS vs EMT,-0.23648689778998405
+scRNA-seq (cells),CID3963,Hypoxia vs Proliferation,-0.10683526088432448
+scRNA-seq (cells),CID3963,OXPHOS vs Proliferation,0.03766607749725661
+scRNA-seq (cells),CID4066,Hypoxia vs EMT,0.20107220861738034
+scRNA-seq (cells),CID4066,OXPHOS vs EMT,-0.20994313119536495
+scRNA-seq (cells),CID4066,Hypoxia vs Proliferation,-0.2110051573947265
+scRNA-seq (cells),CID4066,OXPHOS vs Proliferation,0.14566093226825239
+scRNA-seq (cells),CID4067,Hypoxia vs EMT,0.16744976311746165
+scRNA-seq (cells),CID4067,OXPHOS vs EMT,-0.16153880776762036
+scRNA-seq (cells),CID4067,Hypoxia vs Proliferation,-0.04078929040498065
+scRNA-seq (cells),CID4067,OXPHOS vs Proliferation,0.0048282781398246875
+scRNA-seq (cells),CID4290A,Hypoxia vs EMT,0.1592311565232463
+scRNA-seq (cells),CID4290A,OXPHOS vs EMT,-0.029057486205121656
+scRNA-seq (cells),CID4290A,Hypoxia vs Proliferation,-0.00031592992427303805
+scRNA-seq (cells),CID4290A,OXPHOS vs Proliferation,0.01919245956212271
+scRNA-seq (cells),CID4461,Hypoxia vs EMT,0.09848903031680575
+scRNA-seq (cells),CID4461,OXPHOS vs EMT,-0.10462193287224947
+scRNA-seq (cells),CID4461,Hypoxia vs Proliferation,-0.11219572252708596
+scRNA-seq (cells),CID4461,OXPHOS vs Proliferation,0.006230314641036465
+scRNA-seq (cells),CID4463,Hypoxia vs EMT,0.10532214693903906
+scRNA-seq (cells),CID4463,OXPHOS vs EMT,-0.14282724668867436
+scRNA-seq (cells),CID4463,Hypoxia vs Proliferation,-0.07012831871579814
+scRNA-seq (cells),CID4463,OXPHOS vs Proliferation,-0.0011842320982539882
+scRNA-seq (cells),CID4471,Hypoxia vs EMT,0.28011833857477325
+scRNA-seq (cells),CID4471,OXPHOS vs EMT,-0.08461283663709881
+scRNA-seq (cells),CID4471,Hypoxia vs Proliferation,-0.2051579799821913
+scRNA-seq (cells),CID4471,OXPHOS vs Proliferation,0.10278680038740895
+scRNA-seq (cells),CID4495,Hypoxia vs EMT,0.16470754435700882
+scRNA-seq (cells),CID4495,OXPHOS vs EMT,-0.31741621164698086
+scRNA-seq (cells),CID4495,Hypoxia vs Proliferation,-0.03546030997345506
+scRNA-seq (cells),CID4495,OXPHOS vs Proliferation,0.19484066093121594
+scRNA-seq (cells),CID44971,Hypoxia vs EMT,0.06659415885232199
+scRNA-seq (cells),CID44971,OXPHOS vs EMT,-0.17630648737385324
+scRNA-seq (cells),CID44971,Hypoxia vs Proliferation,0.008011427706267608
+scRNA-seq (cells),CID44971,OXPHOS vs Proliferation,0.1331002049233069
+scRNA-seq (cells),CID44991,Hypoxia vs EMT,0.26080312034982767
+scRNA-seq (cells),CID44991,OXPHOS vs EMT,-0.22025670196714814
+scRNA-seq (cells),CID44991,Hypoxia vs Proliferation,-0.14404803018554996
+scRNA-seq (cells),CID44991,OXPHOS vs Proliferation,-0.04175173161583986
+scRNA-seq (cells),CID4513,Hypoxia vs EMT,0.31405741268654674
+scRNA-seq (cells),CID4513,OXPHOS vs EMT,-0.2736612568436105
+scRNA-seq (cells),CID4513,Hypoxia vs Proliferation,-0.36364519243084825
+scRNA-seq (cells),CID4513,OXPHOS vs Proliferation,0.3132494322186791
+scRNA-seq (cells),CID4515,Hypoxia vs EMT,0.1780377396006784
+scRNA-seq (cells),CID4515,OXPHOS vs EMT,-0.04166843358779114
+scRNA-seq (cells),CID4515,Hypoxia vs Proliferation,-0.10933510469969032
+scRNA-seq (cells),CID4515,OXPHOS vs Proliferation,0.06685499752678081
+scRNA-seq (cells),CID45171,Hypoxia vs EMT,0.21433310089627688
+scRNA-seq (cells),CID45171,OXPHOS vs EMT,-0.133289625400581
+scRNA-seq (cells),CID45171,Hypoxia vs Proliferation,-0.09132619133891562
+scRNA-seq (cells),CID45171,OXPHOS vs Proliferation,0.21818673549173614
+scRNA-seq (cells),CID4523,Hypoxia vs EMT,0.3157048394513686
+scRNA-seq (cells),CID4523,OXPHOS vs EMT,-0.3668518453529294
+scRNA-seq (cells),CID4523,Hypoxia vs Proliferation,-0.3315627961449072
+scRNA-seq (cells),CID4523,OXPHOS vs Proliferation,0.11949911542729945
+scRNA-seq (cells),CID4530N,Hypoxia vs EMT,0.17433243535927317
+scRNA-seq (cells),CID4530N,OXPHOS vs EMT,-0.014245057683249764
+scRNA-seq (cells),CID4530N,Hypoxia vs Proliferation,-0.019233979651192043
+scRNA-seq (cells),CID4530N,OXPHOS vs Proliferation,0.0077441073916677
+scRNA-seq (cells),CID4535,Hypoxia vs EMT,0.16203071789717635
+scRNA-seq (cells),CID4535,OXPHOS vs EMT,-0.05713256096821053
+scRNA-seq (cells),CID4535,Hypoxia vs Proliferation,-0.022279794751968132
+scRNA-seq (cells),CID4535,OXPHOS vs Proliferation,0.049112661462750125
+Visium (cancer spots),1142243F,Hypoxia vs EMT,0.12039645044080595
+Visium (cancer spots),1142243F,Hypoxia vs Proliferation,-0.16881606545714178
+Visium (cancer spots),1142243F,OXPHOS vs EMT,-0.33295372497634484
+Visium (cancer spots),1142243F,OXPHOS vs Proliferation,0.07335009303569251
+Visium (cancer spots),1160920F,Hypoxia vs EMT,0.07117594643895613
+Visium (cancer spots),1160920F,Hypoxia vs Proliferation,-0.05027348532886784
+Visium (cancer spots),1160920F,OXPHOS vs EMT,-0.46268357452790415
+Visium (cancer spots),1160920F,OXPHOS vs Proliferation,0.24712458066524332
+Visium (cancer spots),CID4290,Hypoxia vs EMT,0.2553258071276321
+Visium (cancer spots),CID4290,Hypoxia vs Proliferation,-0.036621835826154754
+Visium (cancer spots),CID4290,OXPHOS vs EMT,-0.18169044640628573
+Visium (cancer spots),CID4290,OXPHOS vs Proliferation,0.009968355513898042
+Visium (cancer spots),CID4465,Hypoxia vs EMT,0.2161931035146324
+Visium (cancer spots),CID4465,Hypoxia vs Proliferation,-0.03745981178132234
+Visium (cancer spots),CID4465,OXPHOS vs EMT,-0.2942313187458978
+Visium (cancer spots),CID4465,OXPHOS vs Proliferation,0.26596088464221757
+Visium (cancer spots),CID44971,Hypoxia vs EMT,0.5844431164892161
+Visium (cancer spots),CID44971,Hypoxia vs Proliferation,-0.4104920181240082
+Visium (cancer spots),CID44971,OXPHOS vs EMT,-0.6372661371757625
+Visium (cancer spots),CID44971,OXPHOS vs Proliferation,0.4220342634846574
+Visium (cancer spots),CID4535,Hypoxia vs EMT,0.23212047662995342
+Visium (cancer spots),CID4535,Hypoxia vs Proliferation,0.019088206392648615
+Visium (cancer spots),CID4535,OXPHOS vs EMT,-0.10365083080713663
+Visium (cancer spots),CID4535,OXPHOS vs Proliferation,0.10161331174436883

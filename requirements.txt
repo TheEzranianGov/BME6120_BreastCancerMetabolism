@@ -9,3 +9,4 @@ seaborn==0.13.2
 statsmodels==0.15.0
 scikit-learn==1.9.1
 ipykernel==7.4.0
+requests>=2.28

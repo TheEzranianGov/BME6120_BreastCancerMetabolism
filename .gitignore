@@ -1,3 +1,4 @@
 # Locally downloaded data and large extracted matrices
 data/paper5-wu2021/GEO/
 data/paper5-wu2021/*.tar.gz
+data/paper5-wu2021/preliminary_metabolic_spatial/
