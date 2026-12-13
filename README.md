@@ -44,6 +44,17 @@ an [HTML copy](docs/analysis_walkthrough.html) is available for offline viewing.
 planning is in [`docs/Wu2021_extension_ideation_report.md`](docs/Wu2021_extension_ideation_report.md),
 with supporting literature reviews in [`docs/literature/`](docs/literature/).
 
+The six-page synthesis is available as
+[`reports/wu2021_final_report.pdf`](reports/wu2021_final_report.pdf), with its standalone
+figure at [`reports/wu2021_final_figure.png`](reports/wu2021_final_figure.png). Rebuild
+the report and its spatial-tile sensitivity table from the saved analysis outputs with:
+
+```bash
+python scripts/render_wu2021_final_report.py
+```
+
+This rendering step does not rerun the original analysis pipeline.
+
 ## Status
 
 Draft. The dev container was test-built on Nov 16, 2026, and all four agent CLIs installed.

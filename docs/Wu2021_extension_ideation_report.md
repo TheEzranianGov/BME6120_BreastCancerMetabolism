@@ -9,7 +9,7 @@ Two other directions are strong companions, one for each of the other parts of y
 - **Revisit section:** a modern-pipeline audit of the original claims. This means ambient-RNA and doublet correction, consensus malignant-cell calling, and a crosswalk of GM1–GM7 to pan-cancer meta-programs. It also includes ecotypes re-derived with newer deconvolution, using the matched bulk RNA-seq as ground truth.
 - **Extension section:** a spatial re-analysis that replaces pairwise Pearson colocalization with modern deconvolution, niche discovery and distance-to-boundary gradients. This supplies the spatial machinery that the metabolic question needs anyway.
 
-![Preliminary analysis: metabolic programs across Wu 2021 cell states and their coupling in single cells and intact tissue](../figures/prelim_metabolic_spatial.png)
+![Preliminary analysis: metabolic programs across Wu 2021 cell states and their coupling in single cells and intact tissue](../results/wu2021_preliminary_metabolic_spatial/prelim_metabolic_spatial.png)
 
 *Figure. (a) Metabolic program scores per cell state, from patient-level pseudobulk (594 cell-state × patient groups with ≥20 cells; states present in ≥3 patients; colour = mean per-gene z-score). (b) Within-patient Spearman correlations between depth-adjusted program scores. Circles: scRNA-seq cancer cells, one point per tumour (n = 19 tumours with ≥150 cancer cells). Triangles: cancer-annotated Visium spots, one point per section (n = 6), with epithelial content regressed out. Gene sets were made disjoint: genes shared between hypoxia and EMT were removed, as were immediate-early/dissociation genes. Bars are medians. (c) Spot scores versus distance to the nearest pathologist-annotated necrotic spot in TNBC 1142243F (3,627 invasive-cancer spots; mean ± s.e.).*
 
@@ -158,9 +158,9 @@ Scores are judgement calls on a 1–3 scale. Novelty reflects the provisional li
 
 ## Supporting files
 
-- [prelim_metabolic_spatial.png](../figures/prelim_metabolic_spatial.png): preliminary figure
-- [metabolic_program_by_cellstate.csv](../results/metabolic_program_by_cellstate.csv): program scores per cell state (panel a)
-- [coupling_scRNA_vs_visium.csv](../results/coupling_scRNA_vs_visium.csv): per-tumour and per-section correlations (panel b)
-- [necrosis_gradient_1142243F.csv](../results/necrosis_gradient_1142243F.csv): spot-level distances and scores (panel c)
-- [visium_morans_I.csv](../results/visium_morans_I.csv): spatial autocorrelation per program and section
-- [hypoxia_emt_disjoint_check.csv](../results/hypoxia_emt_disjoint_check.csv): gene-set-overlap control
+- [prelim_metabolic_spatial.png](../results/wu2021_preliminary_metabolic_spatial/prelim_metabolic_spatial.png): preliminary figure
+- [metabolic_program_by_cellstate.csv](../results/wu2021_preliminary_metabolic_spatial/metabolic_program_by_cellstate.csv): program scores per cell state (panel a)
+- [coupling_scRNA_vs_visium.csv](../results/wu2021_preliminary_metabolic_spatial/coupling_scRNA_vs_visium.csv): per-tumour and per-section correlations (panel b)
+- [necrosis_gradient_1142243F.csv](../results/wu2021_preliminary_metabolic_spatial/necrosis_gradient_1142243F.csv): spot-level distances and scores (panel c)
+- [visium_morans_I.csv](../results/wu2021_preliminary_metabolic_spatial/visium_morans_I.csv): spatial autocorrelation per program and section
+- [hypoxia_emt_disjoint_check.csv](../results/wu2021_preliminary_metabolic_spatial/hypoxia_emt_disjoint_check.csv): gene-set-overlap control
